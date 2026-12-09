@@ -13,7 +13,7 @@ site:
 
 memos:
   # 至少命中一个才收录；空数组 = 不限
-  include_labels: [Murmur]
+  include_labels: [Memo]
   # 命中任意一个即排除
   exclude_labels: []
   # 命中则置顶（置顶 label 不会出现在展示标签里）
