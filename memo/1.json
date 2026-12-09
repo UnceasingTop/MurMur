@@ -1,0 +1,28 @@
+{
+  "number": 1,
+  "title": "测试",
+  "content": "hello world",
+  "author": {
+    "login": "UnceasingTop",
+    "name": "UnceasingTop",
+    "avatar_url": "https://avatars.githubusercontent.com/u/237699366?v=4",
+    "url": "https://github.com/UnceasingTop"
+  },
+  "created_at": "2026-12-09T15:54:03Z",
+  "updated_at": "2026-12-09T16:06:07Z",
+  "labels": [
+    {
+      "name": "memo",
+      "color": "c38587"
+    }
+  ],
+  "pinned": false,
+  "url": "https://github.com/UnceasingTop/MurMur/issues/1",
+  "state": "open",
+  "render": {
+    "gfm": true,
+    "breaks": true
+  },
+  "prev": null,
+  "next": null
+}
