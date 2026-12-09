@@ -5,6 +5,19 @@
   "feed_url": "https://unceasingtop.github.io/memo/feed.json",
   "items": [
     {
+      "id": "4",
+      "url": "https://unceasingtop.github.io/memo/#/memo/4",
+      "title": "渴望沉思",
+      "content_text": "每天都在飞奔向前，对获取到的信息不加咀嚼就照单全收。就像狼吞虎咽之后消化不良一般，我的内心充满着杂乱的信息。我无比渴望能够拥有一段不被ddl追赶的，可以深入思考的时间，对一切仔细审视，细细梳理。",
+      "date_published": "2026-12-09T18:31:30Z",
+      "date_modified": "2026-12-09T18:31:30Z",
+      "authors": [
+        {
+          "name": "UnceasingTop"
+        }
+      ]
+    },
+    {
       "id": "3",
       "url": "https://unceasingtop.github.io/memo/#/memo/3",
       "title": "永远尊重需求，明确了需求才能有行动。有需求时，记得及时记录下来。",

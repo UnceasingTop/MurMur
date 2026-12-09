@@ -23,6 +23,9 @@
     "gfm": true,
     "breaks": true
   },
-  "prev": null,
+  "prev": {
+    "number": 4,
+    "title": "渴望沉思"
+  },
   "next": null
 }

@@ -1,0 +1,31 @@
+{
+  "number": 4,
+  "title": "渴望沉思",
+  "content": "每天都在飞奔向前，对获取到的信息不加咀嚼就照单全收。就像狼吞虎咽之后消化不良一般，我的内心充满着杂乱的信息。我无比渴望能够拥有一段不被ddl追赶的，可以深入思考的时间，对一切仔细审视，细细梳理。",
+  "author": {
+    "login": "UnceasingTop",
+    "name": "UnceasingTop",
+    "avatar_url": "https://avatars.githubusercontent.com/u/237699366?v=4",
+    "url": "https://github.com/UnceasingTop"
+  },
+  "created_at": "2026-12-09T18:31:30Z",
+  "updated_at": "2026-12-09T18:31:30Z",
+  "labels": [
+    {
+      "name": "memo",
+      "color": "c38587"
+    }
+  ],
+  "pinned": false,
+  "url": "https://github.com/UnceasingTop/MurMur/issues/4",
+  "state": "open",
+  "render": {
+    "gfm": true,
+    "breaks": true
+  },
+  "prev": null,
+  "next": {
+    "number": 3,
+    "title": "永远尊重需求，明确了需求才能有行动。有需求时，记得及时记录下来。"
+  }
+}
