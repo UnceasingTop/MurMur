@@ -6,16 +6,16 @@
 site:
   title: "Memo"
   # feed 里拼绝对链接用；末尾不要带斜杠
-  base_url: "https://catwb.github.io/MurMur"
+  base_url: https://unceasingtop.github.io/memo/"
   # 页脚的项目仓库地址（必填）：标明这是谁的项目，显示名自动取 URL 里的 owner/repo。
   # 留空会退回 CI 里的 GITHUB_REPOSITORY；两者都没有则页脚不显示仓库链接并告警。
   repo: "https://github.com/UnceasingTop/MurMur"
 
 memos:
   # 至少命中一个才收录；空数组 = 不限
-  include_labels: [Memo]
+  include_labels: [memo]
   # 命中任意一个即排除
-  exclude_labels: []
+  exclude_labels: [private]
   # 命中则置顶（置顶 label 不会出现在展示标签里）
   pinned_labels: ["置顶", "pinned"]
   # 与 workflow 粗筛配合：workflow 只拦 NONE，精确白名单在这里
