@@ -1,0 +1,31 @@
+{
+  "number": 6,
+  "title": "生活方式",
+  "content": "我的生活方式没有错，他的生活方式也没有错。我们只是各自顺应自己的居住条件和个人需求发展出对应的优解而已。",
+  "author": {
+    "login": "UnceasingTop",
+    "name": "UnceasingTop",
+    "avatar_url": "https://avatars.githubusercontent.com/u/237699366?v=4",
+    "url": "https://github.com/UnceasingTop"
+  },
+  "created_at": "2026-12-10T06:07:01Z",
+  "updated_at": "2026-12-10T06:07:01Z",
+  "labels": [
+    {
+      "name": "memo",
+      "color": "c38587"
+    }
+  ],
+  "pinned": false,
+  "url": "https://github.com/UnceasingTop/MurMur/issues/6",
+  "state": "open",
+  "render": {
+    "gfm": true,
+    "breaks": true
+  },
+  "prev": null,
+  "next": {
+    "number": 5,
+    "title": "羽衣甘蓝豆浆"
+  }
+}
