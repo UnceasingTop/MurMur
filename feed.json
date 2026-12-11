@@ -5,6 +5,19 @@
   "feed_url": "https://unceasingtop.github.io/memo/feed.json",
   "items": [
     {
+      "id": "8",
+      "url": "https://unceasingtop.github.io/memo/#/memo/8",
+      "title": "论文写作",
+      "content_text": "论文的文字并不是在数据获取之后才产生的，而是在项目进行过程中慢慢生成的。文字是项目内容的符号化产物。",
+      "date_published": "2026-12-11T07:52:47Z",
+      "date_modified": "2026-12-11T07:52:47Z",
+      "authors": [
+        {
+          "name": "UnceasingTop"
+        }
+      ]
+    },
+    {
       "id": "7",
       "url": "https://unceasingtop.github.io/memo/#/memo/7",
       "title": "情绪性娱乐",

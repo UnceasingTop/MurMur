@@ -1,0 +1,31 @@
+{
+  "number": 8,
+  "title": "论文写作",
+  "content": "论文的文字并不是在数据获取之后才产生的，而是在项目进行过程中慢慢生成的。文字是项目内容的符号化产物。",
+  "author": {
+    "login": "UnceasingTop",
+    "name": "UnceasingTop",
+    "avatar_url": "https://avatars.githubusercontent.com/u/237699366?v=4",
+    "url": "https://github.com/UnceasingTop"
+  },
+  "created_at": "2026-12-11T07:52:47Z",
+  "updated_at": "2026-12-11T07:52:47Z",
+  "labels": [
+    {
+      "name": "memo",
+      "color": "c38587"
+    }
+  ],
+  "pinned": false,
+  "url": "https://github.com/UnceasingTop/MurMur/issues/8",
+  "state": "open",
+  "render": {
+    "gfm": true,
+    "breaks": true
+  },
+  "prev": null,
+  "next": {
+    "number": 7,
+    "title": "情绪性娱乐"
+  }
+}

@@ -23,7 +23,10 @@
     "gfm": true,
     "breaks": true
   },
-  "prev": null,
+  "prev": {
+    "number": 8,
+    "title": "论文写作"
+  },
   "next": {
     "number": 6,
     "title": "生活方式"
