@@ -5,6 +5,19 @@
   "feed_url": "https://unceasingtop.github.io/memo/feed.json",
   "items": [
     {
+      "id": "7",
+      "url": "https://unceasingtop.github.io/memo/#/memo/7",
+      "title": "情绪性娱乐",
+      "content_text": "在面对负面情绪时，不着手解决负面情绪的来源（工作、挫折、焦虑），而是进行大量娱乐- 活动来麻痹自己。这种为了安抚负面情绪的娱乐活动有时是有效的：暂时转移注意力，有时能发现解决问题的真正方法。但是如果仅仅依靠这一手段解决负面情绪，不仅容易掩盖真正的问题，还会打乱日常生活节奏：每当产生负面情绪就开始刷手机，无心工作。",
+      "date_published": "2026-12-11T05:27:41Z",
+      "date_modified": "2026-12-11T05:27:41Z",
+      "authors": [
+        {
+          "name": "UnceasingTop"
+        }
+      ]
+    },
+    {
       "id": "6",
       "url": "https://unceasingtop.github.io/memo/#/memo/6",
       "title": "生活方式",

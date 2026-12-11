@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T06:07:19.357Z",
+  "generated_at": "2026-12-11T05:27:57.076Z",
   "site": {
     "title": "Memo"
   },
@@ -9,6 +9,28 @@
     "breaks": true
   },
   "memos": [
+    {
+      "number": 7,
+      "title": "情绪性娱乐",
+      "excerpt": "在面对负面情绪时，不着手解决负面情绪的来源（工作、挫折、焦虑），而是进行大量娱乐- 活动来麻痹自己。这种为了安抚负面情绪的娱乐活动有时是有效的：暂时转移注意力，有时能发现解决问题的真正方法。但是如果仅仅依靠这一手段解决负面情绪，不仅容易掩盖真正的问题，还会打乱日常生活节奏：每当产生负面情绪就开始刷手机，无心工作。",
+      "author": {
+        "login": "UnceasingTop",
+        "name": "UnceasingTop",
+        "avatar_url": "https://avatars.githubusercontent.com/u/237699366?v=4",
+        "url": "https://github.com/UnceasingTop"
+      },
+      "created_at": "2026-12-11T05:27:41Z",
+      "updated_at": "2026-12-11T05:27:41Z",
+      "labels": [
+        {
+          "name": "memo",
+          "color": "c38587"
+        }
+      ],
+      "pinned": false,
+      "url": "https://github.com/UnceasingTop/MurMur/issues/7",
+      "state": "open"
+    },
     {
       "number": 6,
       "title": "生活方式",
@@ -100,6 +122,7 @@
   ],
   "index_by_date": {
     "2026-12": [
+      7,
       6,
       5,
       4,
