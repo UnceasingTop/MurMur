@@ -5,6 +5,19 @@
   "feed_url": "https://unceasingtop.github.io/memo/feed.json",
   "items": [
     {
+      "id": "9",
+      "url": "https://unceasingtop.github.io/memo/#/memo/9",
+      "title": "现在的某些部分是过去的总和",
+      "content_text": "翻阅过去写下的文字发现，现在写的东西有很多是过去的变种。这说明曾经的思想会一直潜藏在无意识之中，悄悄塑造着未来的思考路径。",
+      "date_published": "2026-12-12T12:11:00Z",
+      "date_modified": "2026-12-12T12:11:00Z",
+      "authors": [
+        {
+          "name": "UnceasingTop"
+        }
+      ]
+    },
+    {
       "id": "8",
       "url": "https://unceasingtop.github.io/memo/#/memo/8",
       "title": "论文写作",

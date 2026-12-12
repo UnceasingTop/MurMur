@@ -1,0 +1,31 @@
+{
+  "number": 9,
+  "title": "现在的某些部分是过去的总和",
+  "content": "翻阅过去写下的文字发现，现在写的东西有很多是过去的变种。这说明曾经的思想会一直潜藏在无意识之中，悄悄塑造着未来的思考路径。",
+  "author": {
+    "login": "UnceasingTop",
+    "name": "UnceasingTop",
+    "avatar_url": "https://avatars.githubusercontent.com/u/237699366?v=4",
+    "url": "https://github.com/UnceasingTop"
+  },
+  "created_at": "2026-12-12T12:11:00Z",
+  "updated_at": "2026-12-12T12:11:00Z",
+  "labels": [
+    {
+      "name": "memo",
+      "color": "c38587"
+    }
+  ],
+  "pinned": false,
+  "url": "https://github.com/UnceasingTop/MurMur/issues/9",
+  "state": "open",
+  "render": {
+    "gfm": true,
+    "breaks": true
+  },
+  "prev": null,
+  "next": {
+    "number": 8,
+    "title": "论文写作"
+  }
+}
