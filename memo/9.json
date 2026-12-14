@@ -23,7 +23,10 @@
     "gfm": true,
     "breaks": true
   },
-  "prev": null,
+  "prev": {
+    "number": 10,
+    "title": "想休息"
+  },
   "next": {
     "number": 8,
     "title": "论文写作"
